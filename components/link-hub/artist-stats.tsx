@@ -4,7 +4,7 @@ import { BarChart3, ExternalLink } from 'lucide-react'
 export function ArtistStats() {
   return (
     <a
-      href="https://songstats.com/artist/lsxq806y"
+      href="https://songstats.com/artist/lsxq806y/prism"
       target="_blank"
       rel="noopener noreferrer"
       className="block group"
