@@ -1,6 +1,7 @@
 import { siteConfig } from '@/config/site'
 import { ProfileHeader } from '@/components/link-hub/profile-header'
 import { CategorySection } from '@/components/link-hub/category-section'
+import { ArtistStats } from '@/components/link-hub/artist-stats'
 import { Footer } from '@/components/link-hub/footer'
 import { ThemeToggle } from '@/components/link-hub/theme-toggle'
 
@@ -45,6 +46,8 @@ export default function Home() {
               <CategorySection key={category.id} category={category} />
             ))}
           </div>
+
+          <ArtistStats />
 
           <Footer />
         </div>
